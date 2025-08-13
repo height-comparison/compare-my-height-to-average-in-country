@@ -1,4 +1,4 @@
-# Compare My Height to Average in Country 🌍📏
+#How to Compare My Height to Average in Country 🌍📏
 
 ![Compare My Height to Average in Country](https://compareheights.org/assets/blog/how-tall-are-men-around-the-world.png)
 
