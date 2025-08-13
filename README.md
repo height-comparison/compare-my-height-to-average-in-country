@@ -64,6 +64,6 @@ With **CompareHeights**, you can **compare my height to average in country** (an
 ## Ready to See Where You Stand? 🎉
 
 Stop guessing—start visualizing! Head over to **CompareHeights** and instantly **compare your height to average in country**.  
-Your friends will want to try it too![https://compareheights.org](https://compareheights.org)
+Your friends will want to try it too! 👉 [https://compareheights.org](https://compareheights.org)
 
 Original link: [Compare My Height to Average in Country](https://compareheights.org/blog/compare-my-height-to-average-in-country)
